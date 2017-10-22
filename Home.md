@@ -6,4 +6,4 @@
 
 ## サポートチャット(質問等はこちらでも受け付けます)
 
-[Gitter](https://gitter.im/elixir_handson_demo2/Lobby)
+[ハンズオンイベント用Chat](https://gitter.im/elixir_handson_demo2/Lobby)
