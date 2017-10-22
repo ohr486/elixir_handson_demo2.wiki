@@ -2,4 +2,4 @@
 
 ## イベントサイト
 
-https://beam-lang.connpass.com/event/60655/
+[Elixir初心者向けハンズオン vol2](https://beam-lang.connpass.com/event/60655/)
