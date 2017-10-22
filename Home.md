@@ -4,6 +4,8 @@
 
 [Elixir初心者向けハンズオン vol2](https://beam-lang.connpass.com/event/60655/)
 
-## サポートチャット(質問等はこちらでも受け付けます)
+## サポートチャット
+
+以下のGitterのChatでも質問等を受け付けます
 
 [ハンズオンイベント用Chat](https://gitter.im/elixir_handson_demo2/Lobby)
