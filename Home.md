@@ -9,3 +9,7 @@
 以下のGitterのChatでも質問等を受け付けます
 
 [ハンズオンイベント用Chat](https://gitter.im/elixir_handson_demo2/Lobby)
+
+## 事前準備
+
+[事前準備](事前準備)
