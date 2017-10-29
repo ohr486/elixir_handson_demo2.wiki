@@ -28,7 +28,7 @@
 
 ## Elixir/Phoenix概要解説資料
 
-TODO
+https://www.slideshare.net/ohr486/elixir2/
 
 ## ハンズオンテキスト
 
